@@ -8,7 +8,7 @@ A Notion-style AI-powered collaborative document editor built with Next.js 15, T
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss)
 ![Tiptap](https://img.shields.io/badge/Tiptap-3-purple)
 ![Yjs](https://img.shields.io/badge/Yjs-CRDT-green)
-
+ 
 ## Features
 
 ### Block-Based Rich Text Editor
