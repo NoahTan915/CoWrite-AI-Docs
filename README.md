@@ -129,7 +129,7 @@ src/
 ### Installation
 
 ```bash
-git clone https://github.com/KaranChandekar/smart-collaborative-editor.git
+git clone https://github.com/NoahTan915/CoWrite-AI-Docs.git
 cd smart-collaborative-editor
 npm install
 ```
